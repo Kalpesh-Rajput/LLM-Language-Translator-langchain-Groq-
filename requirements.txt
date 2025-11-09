@@ -1,0 +1,7 @@
+langchain
+fastapi
+langchain-groq
+langserve
+python-dotenv
+ipykernel
+langchain-core 

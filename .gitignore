@@ -1,0 +1,27 @@
+# Virtual environments
+venv/
+lcelenv/
+langchainenv/
+
+# Environment variables
+.env
+
+# Python cache and build files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+
+# IDE folders
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temporary
+*.log
+*.tmp
